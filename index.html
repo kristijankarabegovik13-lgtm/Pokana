@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="mk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="theme-color" content="#3b0712" />
+  <title>Свадбена покана — Марија & Мирослав</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Serif:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="scene" id="scene" aria-label="Интерактивна свадбена покана">
+    <section class="envelope" id="envelope">
+      <div class="back-panel"></div>
+      <div class="texture texture-left"></div>
+      <div class="texture texture-right"></div>
+
+      <div class="card" id="card" aria-hidden="true">
+        <div class="card-content">
+          <p class="intro">Со голема радост и особена чест, ве покануваме да бидете дел од нашата свадбена свеченост.</p>
+          <div class="heart-stage" id="heartStage">
+            <div class="petal-layer" id="petalLayer" aria-hidden="true"></div>
+            <h1 class="names">Марија<br><span>&amp;</span> Мирослав</h1>
+          </div>
+          <p class="invite">Дојдете да ја прославиме нашата љубов и почетокот на нашиот заеднички живот.</p>
+          <div class="event-details">
+            <p class="date">09.05.2027</p>
+            <p class="time">18:30 часот</p>
+            <p class="place">Ресторан Бисер</p>
+          </div>
+          <p class="closing">Вашето присуство ќе ја направи нашата среќа уште поголема.<br><strong>Со љубов, Марија и Мирослав</strong></p>
+        </div>
+      </div>
+
+      <div class="flap" id="flap"></div>
+      <div class="bottom-fold"></div>
+      <button class="seal" id="seal" aria-label="Отвори ја поканата">
+        <span class="seal-inner">ММ</span>
+      </button>
+    </section>
+
+    <p class="hint" id="hint">Допрете го печатот за да ја отворите поканата</p>
+    <button class="music-toggle" id="musicToggle" type="button" aria-label="Исклучи музика" title="Музика" hidden>🔊</button>
+    <button class="replay" id="replay" type="button" hidden>Повтори</button>
+    <audio id="weddingMusic" preload="auto" loop>
+      <source src="wedding-march.mp3" type="audio/mpeg">
+    </audio>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
