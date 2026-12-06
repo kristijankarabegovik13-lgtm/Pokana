@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="mk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="theme-color" content="#3b0712" />
+  <title>Свадбена покана — Марија & Мирослав</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Serif:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=4" />
+</head>
+<body>
+  <main class="scene" id="scene" aria-label="Интерактивна свадбена покана">
+    <div class="toolbar"><button class="music-toggle" id="musicToggle" type="button" aria-label="Исклучи музика" title="Музика" hidden>🔊</button><button class="replay" id="replay" type="button" hidden>Повтори</button></div>
+    <section class="envelope" id="envelope">
+      <div class="back-panel" aria-hidden="true"></div>
+      <svg class="envelope-art" viewBox="0 0 400 600" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#69162a"/><stop offset=".48" stop-color="#420817"/><stop offset="1" stop-color="#25060e"/></linearGradient>
+          <linearGradient id="front" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#561020"/><stop offset=".55" stop-color="#350610"/><stop offset="1" stop-color="#641329"/></linearGradient>
+          <linearGradient id="satin" x1="0" y1="0" x2="1" y2=".2"><stop stop-color="#360810"/><stop offset=".18" stop-color="#762337"/><stop offset=".48" stop-color="#8d3045"/><stop offset=".78" stop-color="#52101f"/><stop offset="1" stop-color="#380811"/></linearGradient>
+          <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#875c37"/><stop offset=".4" stop-color="#e3bf83"/><stop offset=".75" stop-color="#b38653"/><stop offset="1" stop-color="#79502d"/></linearGradient>
+          <pattern id="weave" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M-4 0L0 4 4 0M0 8L4 4 8 8M4 0L8 4 12 0" fill="none" stroke="#f3c6b0" stroke-opacity=".18" stroke-width=".65"/><path d="M0 0L4 4 8 0M-4 8L0 4 4 8M4 8L8 4 12 8" fill="none" stroke="#24050d" stroke-opacity=".32" stroke-width=".65"/></pattern>
+          <pattern id="grain" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".45" fill="#e1a3a5" opacity=".12"/><circle cx="3.5" cy="3.5" r=".4" fill="#19030a" opacity=".20"/></pattern>
+        </defs>
+        <rect width="400" height="600" fill="url(#paper)"/>
+        <rect width="400" height="600" fill="url(#grain)"/>
+        <g class="front-fold">
+          <path d="M0 250L200 282 400 250V600H0Z" fill="url(#front)"/>
+          <path d="M0 250L200 282 400 250V600H0Z" fill="url(#grain)"/>
+          <path d="M0 250L200 282 400 250" fill="none" stroke="#bd7d72" stroke-opacity=".22" stroke-width="1"/>
+          <g fill="url(#satin)" stroke="url(#gold)" stroke-width="1.1">
+            <path d="M181 263L207 284 49 600H11Z"/>
+            <path d="M219 263L193 284 351 600H389Z"/>
+          </g>
+          <path d="M181 263L207 284 49 600H11ZM219 263L193 284 351 600H389Z" fill="url(#weave)"/>
+        </g>
+        <g class="top-fold">
+          <path d="M0 0H400L200 282Z" fill="url(#paper)" stroke="#2a050c" stroke-width="1.3"/>
+          <path d="M0 0H400L200 282Z" fill="url(#grain)"/>
+          <g fill="url(#satin)" stroke="url(#gold)" stroke-width="1.1">
+            <path d="M22 0H60L219 269 200 282 182 267Z"/>
+            <path d="M340 0H378L218 267 200 282 181 269Z"/>
+          </g>
+          <path d="M22 0H60L219 269 200 282 182 267ZM340 0H378L218 267 200 282 181 269Z" fill="url(#weave)"/>
+          <path d="M9 4L200 273 391 4" fill="none" stroke="url(#gold)" stroke-opacity=".45" stroke-width=".8"/>
+        </g>
+      </svg>
+
+      <div class="card" id="card" aria-hidden="true">
+        <div class="card-content">
+          <p class="intro">Со голема радост и особена чест, ве покануваме да бидете дел од нашата свадбена свеченост.</p>
+          <div class="heart-stage" id="heartStage">
+            <div class="petal-layer" id="petalLayer" aria-hidden="true"></div>
+            <h1 class="names"><span class="first-name">Марија</span><span class="second-name"><span class="amp">&amp;</span> Мирослав</span></h1>
+          </div>
+          <p class="invite">Дојдете да ја прославиме нашата љубов и почетокот на нашиот заеднички живот.</p>
+          <div class="event-details">
+            <p class="date">09.05.2027</p>
+            <p class="time">18:30 часот</p>
+            <p class="place">Ресторан Бисер</p>
+          </div>
+          <p class="closing">Вашето присуство ќе ја направи нашата среќа уште поголема.<br><strong>Со љубов, Марија и Мирослав</strong></p>
+        </div>
+      </div>
+
+      <button class="seal" id="seal" aria-label="Отвори ја поканата">
+        <span class="seal-inner" aria-hidden="true"><span>M</span><span class="seal-amp">&amp;</span><span>M</span></span>
+      </button>
+    </section>
+
+    <p class="hint" id="hint">Допрете го печатот за да ја отворите поканата</p>
+    <audio id="weddingMusic" preload="auto" loop>
+      <source src="wedding-march.mp3" type="audio/mpeg">
+    </audio>
+  </main>
+  <script src="script.js?v=4"></script>
+</body>
+</html>
